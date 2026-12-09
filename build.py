@@ -16,7 +16,7 @@ PAGES = {
     "index":   ("Parnell Cricket Club – Inspiring a love of cricket in Tāmaki Makaurau",
                 "Parnell Cricket Club, est. 1858 – New Zealand's oldest cricket club. Junior, youth and senior cricket in Auckland. Club of the Year 2024 & 2025.", ""),
     "join":    ("Join the club – Parnell Cricket Club",
-                "Register for the 2026/27 season on PlayHQ. Fees, payment details, refunds and the junior waitlist.", "join"),
+                "Register for the 2026/27 season on PlayHQ. Grades, payment details, refunds and the junior waitlist.", "join"),
     "play":    ("Play cricket – Parnell Cricket Club",
                 "Junior, youth and senior cricket for boys, girls, men and women at Parnell Cricket Club.", "play"),
     "juniors": ("Junior cricket (Years 0–8) – Parnell Cricket Club",
